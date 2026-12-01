@@ -117,3 +117,49 @@ h1:before, .anchor:before {
 .publication-authors, .publication-venue { color: #555; }
 .publication-links a { text-decoration: none; }
 .publication-links a:hover { text-decoration: underline; }
+
+/* Soft green section markers and orange current-navigation accents. */
+:root {
+  --accent-orange: #e7a064;
+  --accent-green: #8ab487;
+}
+.page__content > h1 {
+  position: relative;
+  padding-left: 0.55em;
+}
+.page__content > h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0.6em;
+  width: 4px;
+  height: 1em;
+  border-radius: 2px;
+  background: var(--accent-green);
+}
+.greedy-nav .visible-links a::before {
+  background: var(--accent-orange);
+  height: 3px;
+  border-radius: 2px;
+}
+.greedy-nav .visible-links a[aria-current="location"]::before {
+  transform: scaleX(1);
+}
+.greedy-nav a[aria-current="location"] { color: #494e52; }
+.greedy-nav .hidden-links a[aria-current="location"] {
+  box-shadow: inset 3px 0 var(--accent-orange);
+}
+
+/* Warm, lightly tinted introduction card. */
+.intro-card {
+  background: #fff7ef;
+  border: 1px solid #f2d7bc;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 1.6em;
+}
+.intro-card > :first-child { margin-top: 0; }
+.intro-card > :last-child { margin-bottom: 0; }
+@media (max-width: 600px) {
+  .intro-card { padding: 16px; }
+}
