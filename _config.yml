@@ -10,8 +10,8 @@ title                    : "Shaoli Hu (Shelley)"
 # Copy the href and img src from the MapMyVisitors image embed for shaolihu.github.io.
 # Use the original URLs with plain & between parameters. Local builds use sample data.
 visitor_map:
-  stats_url: ""
-  image_url: ""
+  stats_url: "https://mapmyvisitors.com/web/1ca42"
+  image_url: "https://mapmyvisitors.com/map.png?d=vyR4Uw2nfI2Gl457IlTrnBma94O_hDvBMLZtNoG4yCw&cl=bdcfdd&co=ffffff&ct=596770&cmo=ec7144&cmn=e7a064&w=900"
 # description              : simple life & interesting work"
 # repository               : "ShaoliHU/ShaoliHU.github.io"
 # google_scholar_stats_use_cdn : true
