@@ -170,12 +170,20 @@ h1:before, .anchor:before {
   margin: 1.5em 0 2em;
   text-align: left;
 
-  svg, img {
+  // Keep the local preview sizing separate from the widget's SVG overlay.
+  > a > svg {
     display: block;
     width: 100%;
     height: auto;
     margin-bottom: 0.75em;
   }
 
+  .jvectormap-marker {
+    fill: var(--accent-orange);
+    fill-opacity: 1;
+  }
+
+  // Keep the statistics link available if the widget is blocked.
+  #mapmyvisitors-widget ~ .visitor-stats { display: none; }
   figcaption { color: #596770; }
 }

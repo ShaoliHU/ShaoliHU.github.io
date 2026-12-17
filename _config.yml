@@ -7,12 +7,11 @@
 
 # Site Settings
 title                    : "Shaoli Hu (Shelley)"
-# Copy the href and img src from the MapMyVisitors image embed for shaolihu.github.io.
-# Use the original URLs with plain & between parameters. Local builds use sample data.
+# The interactive widget supports custom marker colors. Local builds use sample data.
 visitor_map:
   stats_url: "https://mapmyvisitors.com/web/1ca42"
   # Match both marker colors (cmo and cmn) to --accent-orange, without the leading #.
-  image_url: "https://mapmyvisitors.com/map.png?d=vyR4Uw2nfI2Gl457IlTrnBma94O_hDvBMLZtNoG4yCw&cl=558bc4&co=ffffff&ct=596770&cmo=e7a064&cmn=e7a064&w=900"
+  script_url: "https://mapmyvisitors.com/map.js?d=vyR4Uw2nfI2Gl457IlTrnBma94O_hDvBMLZtNoG4yCw&cl=558bc4&co=ffffff&ct=596770&cmo=e7a064&cmn=e7a064&w=a"
 # description              : simple life & interesting work"
 # repository               : "ShaoliHU/ShaoliHU.github.io"
 # google_scholar_stats_use_cdn : true

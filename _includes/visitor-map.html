@@ -1,6 +1,6 @@
-{% assign map_image = site.visitor_map.image_url | strip %}
+{% assign map_script = site.visitor_map.script_url | strip %}
 {% assign map_stats = site.visitor_map.stats_url | strip %}
-{% if jekyll.environment == "development" or map_image != "" and map_stats != "" %}
+{% if jekyll.environment == "development" or map_script != "" and map_stats != "" %}
 <h1 id="visitors">🌍 Visitors</h1>
 <figure class="visitor-map">
   {% if jekyll.environment == "development" %}
@@ -9,9 +9,8 @@
   </a>
   <figcaption>Sample locations · <a href="https://mapmyvisitors.com/web/1bvcg" rel="noopener noreferrer">View demo statistics</a></figcaption>
   {% else %}
-  <a href="{{ map_stats | escape }}" rel="noopener noreferrer">
-    <img src="{{ map_image | escape }}" alt="World map of approximate visitor locations — view statistics">
-  </a>
+  <script defer id="mapmyvisitors" src="{{ map_script | escape }}"></script>
+  <a class="visitor-stats" href="{{ map_stats | escape }}" rel="noopener noreferrer">View visitor statistics</a>
   {% endif %}
 </figure>
 {% endif %}
