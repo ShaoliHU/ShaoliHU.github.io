@@ -163,3 +163,19 @@ h1:before, .anchor:before {
 @media (max-width: 600px) {
   .intro-card { padding: 16px; }
 }
+
+.visitor-map {
+  display: block;
+  max-width: 450px;
+  margin: 1.5em auto 2em;
+  text-align: center;
+
+  svg, img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 0.75em;
+  }
+
+  figcaption { color: #596770; }
+}
