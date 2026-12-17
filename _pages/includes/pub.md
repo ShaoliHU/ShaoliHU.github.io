@@ -6,7 +6,7 @@
 
 <div class="publication-entry">
   <div class="publication-title"><strong>Agentic Robotics: A Functional Perspective</strong></div>
-  <div class="publication-authors"><strong>Shaoli Hu</strong><sup>*</sup>, Kaichen Zhou<sup>*</sup>, Xuan Qi<sup>*</sup>, Yuhong Zhao<sup>*</sup>, Yue Ma, Feng Chen, Yuelei Li, Zhuoyang Liu, Ao Qu, Mazeyu Ji, Ruihai Wu, Xiaomeng Hu, Zhiqin Yang, Chenxin Li, Tsung-Yi Ho, Zhiyong Fan, Qifeng Chen, Jinhua Zhao, Wenhan Luo, Mengyu Wang, Mac Schwager, Paul Liang, Fangneng Zhan<sup>‡</sup></div>
+  <div class="publication-authors"><strong>Shaoli Hu</strong><sup>*</sup>, Kaichen Zhou<sup>*</sup>, Xuan Qi<sup>*</sup>, Yuhong Zhao<sup>*</sup>, Yue Ma, Feng Chen, Yuelei Li, Zhuoyang Liu, Ao Qu, Mazeyu Ji, Ruihai Wu, Haolin Yang, Xiaomeng Hu, Zhiqin Yang, Chenxin Li, Tsung-Yi Ho, Zhiyong Fan, Qifeng Chen, Jinhua Zhao, Wenhan Luo, Yike Guo, Mengyu Wang, Mac Schwager, Paul Liang, Fangneng Zhan<sup>‡</sup></div>
   <div class="publication-venue"><em>arXiv · 2026</em></div>
   <div class="publication-links">[<a href="https://arxiv.org/abs/2611.39572">Paper</a>] [<a href="https://github.com/Agentic-Robotics/Agentic-Robotics">Project</a>]</div>
 </div>
